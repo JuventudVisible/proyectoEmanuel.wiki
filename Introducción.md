@@ -1,6 +1,6 @@
 #  Juventud Visible
 
-Un proyecto enfocado a las diversidad de actividades que se realizan en el ministerio de Jóvenes de la iglesia Emanuel Popular #2.
+Un proyecto enfocado a las diversas actividades que se realizan en el ministerio de Jóvenes de la iglesia Emanuel Popular #2.
 
 ## Objetivo Principal
 
